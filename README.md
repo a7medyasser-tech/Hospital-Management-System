@@ -1,0 +1,1 @@
+A desktop-based Java application designed to streamline hospital operations. It includes modules for managing patient records, assigning doctors, handling diagnoses, and maintaining hospital staff data. The system features a user-friendly GUI built with Swing and integrates with SQL Server for secure data storage and retrieval.
